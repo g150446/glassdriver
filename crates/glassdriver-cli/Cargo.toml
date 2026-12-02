@@ -1,0 +1,12 @@
+[package]
+name = "glassdriver-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "glassdriver"
+path = "src/main.rs"
+
+[dependencies]
+glassdriver = { path = "../glassdriver" }

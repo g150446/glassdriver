@@ -1,0 +1,8 @@
+glassdriver
+Copyright glassdriver contributors
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+glassdriver drives a browser through agent-browser
+(https://github.com/vercel-labs/agent-browser, Apache-2.0), which is invoked as a
+separate program and is not bundled with this repository.

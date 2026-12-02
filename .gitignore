@@ -1,0 +1,5 @@
+/target
+.DS_Store
+*.log
+# local-only denylist for the public-content check (never commit)
+.public-denylist

@@ -1,0 +1,8 @@
+[package]
+name = "glassdriver"
+description = "An auditable, safety-first runtime for AI agents that drive a browser (built on agent-browser)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
